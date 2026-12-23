@@ -31,6 +31,10 @@ Run the tests with `.venv/bin/pip install pytest && .venv/bin/python -m pytest t
 
 ## Put it online
 
-The `Dockerfile` works on most hosts. Set `SEC_CONTACT_EMAIL` there. There is no login, so anyone with the link could use it, and
-could spend your AI credit if you set an API key. Add a password first. Yahoo's data is for personal use, so switch to a licensed price source
-before opening it to others.
+1. Put this folder in a **private** GitHub repository. Leave out `.env`, `.venv` and `.cache`.
+2. On render.com choose New, then Blueprint, and pick the repository. `render.yaml` holds the settings.
+3. Render asks for `SEC_CONTACT_EMAIL` and `APP_PASSWORD`. Use a password of 10 or more characters that you use nowhere else.
+4. Share the link and the password.
+
+The hosted version will not open until a password is set. Changing `APP_PASSWORD` signs everyone out.
+Yahoo's data is meant for personal use, so keep this to a few friends unless you switch to a licensed price source.

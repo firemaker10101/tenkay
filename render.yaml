@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: tenkay
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: SEC_CONTACT_EMAIL
+        sync: false
+      - key: APP_PASSWORD
+        sync: false
+      - key: SECRET_KEY
+        generateValue: true
